@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissões padrão mínimas para a janela principal do Aura.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

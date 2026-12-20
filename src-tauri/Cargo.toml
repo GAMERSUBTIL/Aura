@@ -1,0 +1,20 @@
+[package]
+name = "aura"
+version = "0.3.0"
+description = "Aura local Linux control center"
+authors = ["Aura contributors"]
+edition = "2021"
+
+[lib]
+name = "aura_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = ["tray-icon"] }
+

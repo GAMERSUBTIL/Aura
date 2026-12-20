@@ -1,0 +1,22 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+.DS_Store
+
+# Configurações locais da máquina
+.agents/
+.aws/
+.codex/
+.env
+.env.*
+!.env.example
+
+# Modelos e dados locais
+*.gguf
+*.onnx
+*.onnx.json
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
